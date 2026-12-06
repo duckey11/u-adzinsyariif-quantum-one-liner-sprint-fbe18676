@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "I tried to ghost my entangled partner, but now we are both "
-    "ignoring each other at exactly the same time, forever."
+    "ignoring each other in perfect sync, forever."
 )
 
 
